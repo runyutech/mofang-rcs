@@ -6,7 +6,7 @@ use think\Db;
 
 function rainyunrcs_MetaData()
 {
-	return ["DisplayName" => "RainyunRcs", "APIVersion" => "1.1", "HelpDoc" => "https://forum.rainyun.com/t/topic/5552",'version'=>'3.0.0'];
+	return ["DisplayName" => "RainyunRcs", "APIVersion" => "1.1", "HelpDoc" => "https://forum.rainyun.com/t/topic/5552",'version'=>'2.4.9'];
 }
 function rainyunrcs_ConfigOptions()
 {
