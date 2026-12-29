@@ -870,19 +870,9 @@ function rainyunrcs_ClientButton($params){
                             'place'=>'console',   // 支持control和console 分别输出在控制和控制台
                             'name'=>'Xtermjs'     // 按钮名称
                    ],
-                   'ssh'=>[
-                            'place'=>'console',   // 支持control和console 分别输出在控制和控制台
-                            'name'=>'SSH'     // 按钮名称
-                   ],
          ];
          return $button;
     }
-}
-
-function rainyunrcs_ssh($params){
-    $host = Db::name('host')->where('id', $params['hostid'])->find();
-    $url="https://ssh.mhjz1.cn/?hostname=".$params['dedicatedip']."&port=".($host["port"] ?: 22)."&username=".$params['username']."&password=".base64_encode($params['password']);
-    return ["status" => "success", "msg" => "SSH启动成功<script type='text/javascript'>window.open('$url', '_blank');</script>"];
 }
 
 function rainyunrcs_getCloudMonthFee($params){
