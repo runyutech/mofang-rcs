@@ -541,7 +541,6 @@ function rainyunrcs_CreateAccount($params)
     if (isset($res["code"]) && $res["code"] == 200) {
         $server_id = $res["data"]["ID"];
         $sys_pwd = $res["data"]["DefaultPass"];
-		rainyunrcs_Curl("https://www.mhjz1.cn/api/rainyun_add_ip_cron", ["id"=>$server_id,"eips"=>json_encode($ip_type)],10,"POST",["x-api-key: " . $params["server_password"]]);
         $detail_url = $params["server_host"] . "/product/" . $params["configoptions"]["type"] . "/" . $server_id;
         $res1 = rainyunrcs_Curl($detail_url, [], 10, "GET", $header);
         $natip = $res1["data"]["Data"]["NatPublicIP"];
